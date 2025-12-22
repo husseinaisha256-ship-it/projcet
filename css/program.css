@@ -1,0 +1,175 @@
+/* GENERAL RESET */
+body{
+    background-color: rgb(209, 206, 206);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.head{
+    background-color: rgb(48, 40, 40);
+    display: flex;
+    gap: 350px;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    position: fixed;
+    color: white;
+
+
+}
+
+.active{
+    text-decoration: underline 2px;
+    text-underline-offset: 4px;
+    font-size: 25px;
+
+}
+
+.navi{
+    display: flex;
+    gap: 70px;
+
+}
+.navi li a{
+    text-decoration: none;
+    color:white;
+
+}
+.navi li a:hover{
+
+    transition: 1s;
+    transform: scale(1.5);
+    display: flex;
+    font-size: large;
+
+}
+
+
+li{
+    list-style-type: none;
+    font-size: 20px;
+    
+    
+    
+}
+
+
+
+.container {
+  max-width: 1500px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+
+.first {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.first h1 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  color: #7b1e3d; 
+}
+
+.first p {
+  color: #555;
+  font-size: 1rem;
+  list-style: 1.5;
+}
+
+
+section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 60px 0;
+  cursor: progress;
+}
+
+
+section div {
+  flex: 1;
+  
+}
+
+section img {
+  flex: 1;
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.one:hover{
+  content: url(/image/edu2.jpg);
+
+}
+
+.two:hover{
+  content: url(/image/info2.jpg);
+
+}
+
+.three:hover{
+  content: url(/image/support2.jpg);
+
+}
+
+.four:hover{
+  content: url(/image/com2.jpg);
+
+}
+
+
+section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #7b1e3d;
+}
+
+section p {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+section ul {
+  padding-left: 20px;
+}
+
+section ul li {
+  margin-bottom: 6px;
+  font-size: larger;
+}
+
+
+.container > p:last-of-type {
+  margin-top: 40px;
+  padding: 25px;
+  background: #f4f0f2;
+  border-left: 5px solid #3a101e;
+  border-radius: 8px;
+  font-weight: 500;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(48, 40, 40);
+    height: 17vh;
+    align-items: center;
+    line-height: 0.5;
+    padding-top: 20px;
+    color: whitesmoke;
+    
+}
+i{
+    color: white;
+    font-size: 25px;
+}
+
+
+
+
+  

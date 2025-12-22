@@ -1,0 +1,148 @@
+
+body {
+   background-color: rgb(209, 206, 206);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.head{
+    background-color: rgb(48, 40, 40);
+    display: flex;
+    gap: 350px;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    position: fixed;
+    color: white;
+
+
+}
+
+.active{
+    text-decoration: underline 2px;
+    text-underline-offset: 4px;
+    font-size: 25px;
+
+}
+
+.navi{
+    display: flex;
+    gap: 70px;
+
+}
+.navi li a{
+    text-decoration: none;
+    color:white;
+
+}
+.navi li a:hover{
+    
+    transition: 1s;
+    transform: scale(1.5);
+    display: inline-block;
+    font-size: large;
+
+}
+
+
+li{
+    list-style-type: none;
+    font-size: 20px;
+    
+    
+    
+}
+section{
+    padding-top: 140px;
+}
+.container {
+  max-width: 940px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  padding-bottom: 50px;
+  padding-top: 20px;
+}
+
+
+#contact{
+  text-align: center;
+  color:  #7b1e3d;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 20px;
+  color: gray;
+}
+
+
+.contact-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+
+.info-box {
+  flex: 1;
+  background: #eee;
+  padding: 15px;
+}
+
+
+form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 30px;
+}
+
+input, textarea {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+}
+
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+button:hover{
+  color:  #7b1e3d;
+  background-color: #eee;
+  border: #7b1e3d solid 3px;
+  border-radius: 5px;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(48, 40, 40);
+    height: 17vh;
+    align-items: center;
+    line-height: 0.5;
+    padding-top: 20px;
+    color: whitesmoke; 
+    margin-top: 100px;
+    
+    
+}
+i{
+    color: white;
+    font-size: 25px;
+}
+
+
+
+
